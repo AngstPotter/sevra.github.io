@@ -1,306 +1,296 @@
+
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SEVRA® | Streetwear</title>
-<meta name="description" content="SEVRA — Independent Streetwear. Built different. Coming soon.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3f1ec">
+  <title>SEVRA — Everyday Uniform</title>
+  <meta name="description" content="SEVRA — Minimal streetwear for everyday life.">
 
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-:root {
- --bg:#080808;
- --white:#f5f5f5;
- --grey:#999;
- --red:#e52b32;
- --line:#282828;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
- background:var(--bg);
- color:var(--white);
- font-family:Inter,Arial,sans-serif;
-}
-a{color:inherit;text-decoration:none}
-nav{
- position:absolute;top:0;left:0;width:100%;
- padding:24px 7%;
- display:flex;align-items:center;
- justify-content:space-between;
- z-index:5;border-bottom:1px solid #ffffff20;
-}
-.logo{
- font-family:'Barlow Condensed',sans-serif;
- font-size:34px;font-weight:900;letter-spacing:4px;
-}
-nav .links{display:flex;gap:30px}
-nav a:not(.logo){
- font-size:10px;font-weight:700;letter-spacing:2px;
-}
-nav a:hover{color:var(--red)}
-.hero{
- min-height:750px;height:100vh;
- display:flex;align-items:center;
- position:relative;overflow:hidden;
- background:
- linear-gradient(90deg,#050505 0%,#050505c9 45%,#05050535 100%),
- url('https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=2000&q=85')
- center/cover;
-}
-.hero-content{
- position:relative;padding:130px 9% 60px;
- max-width:950px;
-}
-.eyebrow{
- font-size:11px;letter-spacing:5px;
- color:var(--red);font-weight:800;
-}
-.hero h1{
- font-family:'Barlow Condensed',sans-serif;
- font-size:clamp(100px,19vw,220px);
- font-weight:900;line-height:.78;
- letter-spacing:-5px;margin:35px 0;
-}
-.hero h1 span{color:var(--red)}
-.hero p{
- font-size:11px;letter-spacing:3px;
- color:#ccc;margin:35px 0;
-}
-.button{
- display:inline-block;padding:17px 29px;
- background:white;color:black;
- font-size:10px;font-weight:800;
- letter-spacing:2px;transition:.25s;
-}
-.button:hover{background:var(--red);color:white}
-.vertical{
- position:absolute;right:4%;bottom:45px;
- writing-mode:vertical-rl;
- color:#aaa;font-size:9px;letter-spacing:4px;
-}
-.ticker{
- overflow:hidden;white-space:nowrap;
- background:var(--red);padding:15px 0;
- font-family:'Barlow Condensed',sans-serif;
- font-weight:900;font-size:23px;letter-spacing:3px;
-}
-.section{padding:110px 8%}
-.label{
- color:var(--red);font-size:10px;
- font-weight:800;letter-spacing:4px;
-}
-.heading{
- font-family:'Barlow Condensed',sans-serif;
- font-size:clamp(50px,8vw,85px);
- line-height:.9;font-weight:900;
- margin:20px 0 45px;
-}
-.cards{
- display:grid;grid-template-columns:repeat(3,1fr);
- gap:18px;
-}
-.card{background:#151515;overflow:hidden}
-.card img{
- width:100%;height:390px;object-fit:cover;
- display:block;filter:grayscale(100%);
- transition:.5s;
-}
-.card:hover img{
- filter:grayscale(0);
- transform:scale(1.04);
-}
-.card-image{overflow:hidden;position:relative}
-.card-tag{
- position:absolute;top:15px;left:15px;
- background:var(--red);padding:8px 12px;
- font-size:9px;font-weight:800;letter-spacing:1px;
-}
-.card-info{padding:22px}
-.card-info h3{
- font-family:'Barlow Condensed',sans-serif;
- font-size:29px;
-}
-.card-info p{
- color:var(--grey);font-size:10px;
- letter-spacing:2px;margin-top:7px;
-}
-.about{
- display:grid;grid-template-columns:1fr 1fr;
- background:#eee;color:#111;
-}
-.about img{
- width:100%;height:100%;min-height:450px;
- object-fit:cover;
-}
-.about-text{
- padding:90px 12%;
- display:flex;flex-direction:column;
- justify-content:center;
-}
-.about-text .heading{margin-bottom:25px}
-.about-text p{
- color:#555;font-size:13px;line-height:2;
-}
-.coming{
- text-align:center;
- padding:140px 20px;
- background:
- linear-gradient(#080808dc,#080808ed),
- url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1800&q=85')
- center/cover;
-}
-.coming .heading{
- font-size:clamp(75px,13vw,145px);
- margin:25px 0;
-}
-.coming .heading span{color:var(--red)}
-.coming p{
- color:#aaa;font-size:11px;letter-spacing:3px;
- margin-bottom:35px;
-}
-.instagram{
- padding:75px 20px;text-align:center;
- border-top:1px solid var(--line);
-}
-.instagram h2{
- font-family:'Barlow Condensed',sans-serif;
- font-size:48px;margin:15px 0;
-}
-.instagram p{
- color:#aaa;font-size:12px;margin-bottom:25px;
-}
-footer{
- padding:35px 8%;border-top:1px solid var(--line);
- display:flex;justify-content:space-between;
- align-items:center;gap:20px;
-}
-footer p{color:#777;font-size:10px}
-footer a{font-size:11px}
-@media(max-width:700px){
- nav{padding:20px 5%}
- nav .links{gap:13px}
- nav a:not(.logo){font-size:8px}
- .logo{font-size:29px}
- .hero{min-height:690px;background-position:60% center}
- .hero-content{padding-left:7%}
- .hero h1{font-size:112px}
- .section{padding:80px 6%}
- .cards{grid-template-columns:1fr}
- .card img{height:420px}
- .about{grid-template-columns:1fr}
- .about img{min-height:350px}
- .about-text{padding:65px 8%}
- footer{flex-direction:column;text-align:center}
-}
-</style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f3f1ec;
+      color: #171717;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header {
+      height: 75px;
+      padding: 0 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #dedbd4;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: 7px;
+    }
+
+    header a {
+      color: #171717;
+      text-decoration: none;
+      font-size: 10px;
+      letter-spacing: 2px;
+    }
+
+    .hero {
+      min-height: 78vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 70px 18px;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: 4px;
+      color: #777;
+      margin-bottom: 30px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 11vw, 115px);
+      font-weight: 800;
+      letter-spacing: -5px;
+      line-height: 0.98;
+    }
+
+    .hero p {
+      margin-top: 28px;
+      font-size: 11px;
+      letter-spacing: 4px;
+      color: #777;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 35px;
+      padding: 16px 30px;
+      background: #171717;
+      color: #fff;
+      text-decoration: none;
+      font-size: 10px;
+      letter-spacing: 3px;
+    }
+
+    section {
+      padding: 85px 7%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 19px;
+      letter-spacing: 5px;
+      margin-bottom: 45px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .product img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      display: block;
+      filter: grayscale(100%);
+    }
+
+    .product h3 {
+      margin-top: 18px;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    .product p {
+      margin-top: 8px;
+      font-size: 9px;
+      letter-spacing: 2px;
+      color: #888;
+    }
+
+    .about {
+      background: #e7e4dd;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .about p {
+      max-width: 520px;
+      margin: auto;
+      color: #666;
+      font-size: 13px;
+      line-height: 2;
+    }
+
+    .coming {
+      background: #171717;
+      color: #f3f1ec;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .coming h2 {
+      font-size: clamp(28px, 7vw, 65px);
+      letter-spacing: -2px;
+    }
+
+    .coming p {
+      margin-top: 22px;
+      font-size: 10px;
+      letter-spacing: 3px;
+      color: #aaa;
+    }
+
+    .coming .button {
+      background: #f3f1ec;
+      color: #171717;
+    }
+
+    footer {
+      padding: 35px 20px;
+      text-align: center;
+      color: #777;
+      font-size: 10px;
+      letter-spacing: 2px;
+    }
+
+    footer a {
+      color: #171717;
+      text-decoration: none;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        height: 65px;
+      }
+
+      .logo {
+        font-size: 21px;
+      }
+
+      .hero {
+        min-height: 70vh;
+      }
+
+      .hero h1 {
+        font-size: clamp(38px, 11vw, 65px);
+        letter-spacing: -2px;
+      }
+
+      .products {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      section {
+        padding: 65px 7%;
+      }
+    }
+  </style>
 </head>
 
-<body id="top">
+<body>
 
-<nav>
- <a href="#top" class="logo">SEVRA®</a>
- <div class="links">
-  <a href="#collection">COLLECTION</a>
-  <a href="#about">ABOUT</a>
-  <a href="#launch">LAUNCH</a>
- </div>
-</nav>
+  <header>
+    <div class="logo">SEVRA</div>
+    <a href="https://www.instagram.com/wear_sevra/" target="_blank">
+      INSTAGRAM ↗
+    </a>
+  </header>
 
-<header class="hero">
- <div class="hero-content">
-  <div class="eyebrow">INDEPENDENT STREETWEAR BRAND</div>
-  <h1>BUILT<br>DIFFERENT<span>.</span></h1>
-  <p>NOT JUST CLOTHING. IT'S AN IDENTITY.</p>
-  <a href="#collection" class="button">DISCOVER SEVRA ↗</a>
- </div>
- <div class="vertical">SEVRA® — EST. 2026</div>
-</header>
+  <main>
 
-<div class="ticker">
- SEVRA® — STREET CULTURE — BUILT DIFFERENT —
- SEVRA® — STREET CULTURE — BUILT DIFFERENT —
-</div>
+    <section class="hero">
+      <div class="eyebrow">A NEW STANDARD OF EVERYDAY WEAR</div>
 
-<section class="section" id="collection">
- <div class="label">01 / THE VISION</div>
- <h2 class="heading">THE NEXT<br>GENERATION.</h2>
+      <h1>EVERYDAY<br>UNIFORM.</h1>
 
- <div class="cards">
-  <article class="card">
-   <div class="card-image">
-    <span class="card-tag">COMING SOON</span>
-    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=85" alt="Fashion outerwear">
-   </div>
-   <div class="card-info">
-    <h3>OUTERWEAR</h3>
-    <p>THE NEXT LAYER.</p>
-   </div>
-  </article>
+      <p>SIMPLICITY IS THE STATEMENT.</p>
 
-  <article class="card">
-   <div class="card-image">
-    <span class="card-tag">COMING SOON</span>
-    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85" alt="Fashion t-shirt">
-   </div>
-   <div class="card-info">
-    <h3>ESSENTIALS</h3>
-    <p>EVERYDAY IDENTITY.</p>
-   </div>
-  </article>
+      <a class="button" href="#collection">EXPLORE SEVRA</a>
+    </section>
 
-  <article class="card">
-   <div class="card-image">
-    <span class="card-tag">COMING SOON</span>
-    <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=900&q=85" alt="Streetwear collection">
-   </div>
-   <div class="card-info">
-    <h3>DAILY UNIFORM</h3>
-    <p>MADE FOR THE STREETS.</p>
-   </div>
-  </article>
- </div>
-</section>
+    <section id="collection">
+      <h2 class="section-title">THE ESSENTIALS</h2>
 
-<section class="about" id="about">
- <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85" alt="Streetwear fashion editorial">
- <div class="about-text">
-  <div class="label">02 / OUR IDENTITY</div>
-  <h2 class="heading">MORE THAN<br>A LABEL.</h2>
-  <p>
-   SEVRA is more than streetwear.
-   It's an attitude, a mindset and a way
-   of expressing yourself. Created for
-   those who choose their own path.
-   No rules. No limits. Just identity.
-  </p>
- </div>
-</section>
+      <div class="products">
 
-<section class="coming" id="launch">
- <div class="label">03 / THE FIRST CHAPTER</div>
- <h2 class="heading">COMING<br><span>SOON.</span></h2>
- <p>THE WAIT WILL BE WORTH IT.</p>
- <a class="button" href="https://www.instagram.com/wear_sevra/" target="_blank" rel="noopener">
-  FOLLOW @WEAR_SEVRA ↗
- </a>
-</section>
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=900"
+            alt="Plain white T-shirt">
+          <h3>EVERYDAY TEE</h3>
+          <p>COMING SOON</p>
+        </div>
 
-<section class="instagram">
- <div class="label">FOLLOW THE MOVEMENT</div>
- <h2>STAY CONNECTED.</h2>
- <p>Follow SEVRA on Instagram for updates and the first drop.</p>
- <a class="button" href="https://www.instagram.com/wear_sevra/" target="_blank" rel="noopener">
-  @WEAR_SEVRA ↗
- </a>
-</section>
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=900"
+            alt="Minimal hoodie">
+          <h3>CLASSIC HOODIE</h3>
+          <p>COMING SOON</p>
+        </div>
 
-<footer>
- <a href="#top" class="logo">SEVRA®</a>
- <p>© 2026 SEVRA. ALL RIGHTS RESERVED.</p>
- <a href="https://www.instagram.com/wear_sevra/">INSTAGRAM ↗</a>
-</footer>
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=900"
+            alt="Minimal streetwear">
+          <h3>DAILY ESSENTIALS</h3>
+          <p>COMING SOON</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about">
+      <h2 class="section-title">OUR VISION</h2>
+
+      <p>
+        Designed around simplicity. Made for everyday life.
+        SEVRA is about timeless essentials, clean silhouettes
+        and confidence without unnecessary details.
+      </p>
+    </section>
+
+    <section class="coming">
+      <h2>LESS, BUT BETTER.</h2>
+      <p>THE FIRST COLLECTION IS COMING.</p>
+
+      <a class="button"
+         href="https://www.instagram.com/wear_sevra/"
+         target="_blank">
+        FOLLOW OUR JOURNEY
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 SEVRA — ALL RIGHTS RESERVED
+    <br><br>
+    <a href="https://www.instagram.com/wear_sevra/" target="_blank">
+      @WEAR_SEVRA
+    </a>
+  </footer>
 
 </body>
 </html>
